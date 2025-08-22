@@ -1,50 +1,117 @@
-# Welcome to your Expo app 👋
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+---
 
-## Get started
+# 🌤️ Clime Search
 
-1. Install dependencies
+**Clime Search** es una aplicación móvil desarrollada con **React Native** y **Expo** que permite consultar el clima de cualquier ciudad en tiempo real, utilizando la API de **OpenWeatherMap**.
+
+La app ofrece una experiencia interactiva, visualmente atractiva y fácil de usar, mostrando datos como la temperatura, humedad, sensación térmica, visibilidad, velocidad del viento, presión atmosférica y más.
+
+---
+
+## 🚀 Funcionalidades
+
+* 🔍 **Búsqueda por ciudad**: el usuario ingresa el nombre de la ciudad para consultar el clima.
+* 🌡️ **Información detallada**:
+
+  * Temperatura actual.
+  * Sensación térmica.
+  * Humedad.
+  * Velocidad del viento.
+  * Visibilidad.
+  * Presión atmosférica.
+  * Temperatura mínima y máxima del día.
+* 🌍 **Soporte internacional**: funciona con cualquier ciudad del mundo.
+* 🎨 **Interfaz moderna** con gradientes, iconos y tarjetas informativas.
+* ⚡ **Indicador de carga** al momento de realizar la búsqueda.
+* ✅ Manejo de errores cuando la ciudad no existe o la API no responde.
+
+---
+
+## 📱 Capturas de pantalla (ejemplo)
+
+* Pantalla de inicio con buscador.
+* Resultados mostrando la ciudad, icono del clima y métricas.
+* Vista estilizada con gradiente de colores.
+
+
+![Pantalla de inicio](assets/images/1.png)
+
+![Resultados del clima](assets/images/image.png)
+
+
+---
+
+## 🛠️ Tecnologías utilizadas
+
+* [React Native](https://reactnative.dev/)
+* [Expo](https://expo.dev/)
+* [Expo Linear Gradient](https://docs.expo.dev/versions/latest/sdk/linear-gradient/)
+* [OpenWeatherMap API](https://openweathermap.org/api)
+
+---
+
+## ⚙️ Instalación y uso
+
+1. Clonar el repositorio:
+
+   ```bash
+   git clone https://github.com/celsofranciscano/clime-search-upds-react-native
+   cd clime-search
+   ```
+
+2. Instalar dependencias:
 
    ```bash
    npm install
    ```
 
-2. Start the app
+3. Instalar el paquete de gradientes:
+
+   ```bash
+   expo install expo-linear-gradient
+   ```
+
+4. Crear una cuenta en [OpenWeatherMap](https://openweathermap.org/api) y obtener una **API Key**.
+
+5. Reemplazar la API Key en el código (`HomeScreen.js`):
+
+   ```js
+   const API_KEY = 'TU_API_KEY';
+   ```
+
+6. Iniciar el proyecto con Expo:
 
    ```bash
    npx expo start
    ```
 
-In the output, you'll find options to open the app in a
+7. Escanea el QR en tu celular con **Expo Go** para probar la app.
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+---
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+## 📌 Estructura principal
 
-## Get a fresh project
+* `HomeScreen.js` → Pantalla principal con buscador y resultados del clima.
+* Uso de **Hooks** (`useState`) para manejo de estado.
+* Llamadas a **fetch** para obtener datos de la API.
+* Estilos definidos en **StyleSheet** con gradientes y tarjetas.
 
-When you're ready, run:
+---
 
-```bash
-npm run reset-project
-```
+## 🔮 Próximas mejoras
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+* 📍 Detección automática de ubicación del usuario.
+* ⏳ Pronóstico extendido (3, 5 o 7 días).
+* 🌓 Modo oscuro.
+* 💾 Guardar ciudades favoritas.
 
-## Learn more
+---
 
-To learn more about developing your project with Expo, look at the following resources:
+## 🤝 Créditos
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+Desarrollado con ❤️ usando **React Native + Expo**.
+Datos meteorológicos proporcionados por **OpenWeatherMap API**.
 
-## Join the community
+---
 
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
